@@ -1,3 +1,2 @@
-**# Art Access API documentation**
-
+# **Art Access API documentation**
 Table of contents 
