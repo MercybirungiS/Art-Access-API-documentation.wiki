@@ -1,6 +1,6 @@
 Description Of Usual Server Responses:
 
-200 OK - the request was successful (some API calls may return 201 instead).
+200 OK - the request was successful 
 
 201 Created - the request was successful and a resource was created.
 
